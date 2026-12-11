@@ -168,4 +168,4 @@ export function leveragesForExchange(ex: Exchange): Leverage[] {
 }
 
 export const APK_URL =
-  'https://drive.google.com/uc?export=download&id=17_DqlPz8wKxIO7fDKXDSN8nfTvHoPJM5';
+  'https://drive.google.com/uc?export=download&id=1PrEQnQ_7lFKe48gFp1CaY1YgTFvqvevO';
