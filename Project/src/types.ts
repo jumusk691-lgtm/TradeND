@@ -168,4 +168,4 @@ export function leveragesForExchange(ex: Exchange): Leverage[] {
 }
 
 export const APK_URL =
-  'sha256:25f164de38cd27361e8fd1eeb90a4e023ba475219294028f85000a8ca2a44ae8';
+  'https://github.com/jumusk691-lgtm/AndroidDeepFilterNet/releases/download/v0.0.1/TradeND.apk';
