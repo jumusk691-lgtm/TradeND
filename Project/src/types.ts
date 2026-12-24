@@ -168,4 +168,4 @@ export function leveragesForExchange(ex: Exchange): Leverage[] {
 }
 
 export const APK_URL =
-  'https://drive.google.com/file/d/1RvIdgmecj9tmk_Pkhm4h38XesYX3u7fz/view?usp=drivesdk';
+  'sha256:25f164de38cd27361e8fd1eeb90a4e023ba475219294028f85000a8ca2a44ae8';
